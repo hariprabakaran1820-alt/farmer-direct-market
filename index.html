@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farmer Direct Market</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2>🌱 Farmer Direct Market</h2>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#products">Products</a>
+        <a href="#calculator">Price Calculator</a>
+        <a href="#farmer">Farmer</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h1>Farmer Direct Market</h1>
+    <h2>From Farmers to Consumers Directly</h2>
+    <p>No unnecessary middlemen. Better earnings for farmers and lower prices for consumers.</p>
+    <a href="#products" class="btn">Explore Products</a>
+</section>
+
+<section id="products">
+    <h1>Our Products</h1>
+    <div class="products">
+        <div class="card">
+            <h2>🍅 Tomato</h2>
+            <p>Farmer Price: ₹25/kg</p>
+            <button onclick="selectProduct('Tomato',25)">Compare Price</button>
+        </div>
+        <div class="card">
+            <h2>🥔 Potato</h2>
+            <p>Farmer Price: ₹30/kg</p>
+            <button onclick="selectProduct('Potato',30)">Compare Price</button>
+        </div>
+        <div class="card">
+            <h2>🥕 Carrot</h2>
+            <p>Farmer Price: ₹35/kg</p>
+            <button onclick="selectProduct('Carrot',35)">Compare Price</button>
+        </div>
+        <div class="card">
+            <h2>🥬 Spinach</h2>
+            <p>Farmer Price: ₹20/kg</p>
+            <button onclick="selectProduct('Spinach',20)">Compare Price</button>
+        </div>
+    </div>
+</section>
+
+<section id="calculator">
+    <h1>Price Comparison Calculator</h1>
+
+    <div class="calculator">
+        <label>Product Name</label>
+        <input type="text" id="product" value="Tomato">
+
+        <label>Farmer Price (₹/kg)</label>
+        <input type="number" id="farmerPrice" value="25">
+
+        <label>Market Price (₹/kg)</label>
+        <input type="number" id="marketPrice" value="40">
+
+        <label>Quantity (kg)</label>
+        <input type="number" id="quantity" value="5">
+
+        <button onclick="calculate()">Calculate Savings</button>
+
+        <h2 id="result">Savings: ₹75</h2>
+    </div>
+</section>
+
+<section id="farmer">
+    <h1>Farmer Registration</h1>
+    <div class="calculator">
+        <input type="text" id="name" placeholder="Farmer Name">
+        <input type="tel" id="phone" placeholder="Phone Number">
+        <input type="text" id="location" placeholder="Village / Location">
+        <input type="text" id="crop" placeholder="Product Name">
+        <button onclick="registerFarmer()">Register</button>
+        <p id="message"></p>
+    </div>
+</section>
+
+<section id="contact">
+    <h1>Contact Us</h1>
+    <p>Team Name: Quantum Minds</p>
+    <p>Project: Farmer Direct Market</p>
+    <p>Email: quantumminds@example.com</p>
+</section>
+
+<footer>
+    <p>© 2026 Farmer Direct Market | Quantum Minds</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
