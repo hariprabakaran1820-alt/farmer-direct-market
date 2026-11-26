@@ -1,0 +1,62 @@
+
+function selectProduct(name, price) {
+    document.getElementById("product").value = name;
+    document.getElementById("farmerPrice").value = price;
+
+    document.getElementById("calculator")
+        .scrollIntoView({ behavior: "smooth" });
+}
+
+function calculate() {
+    let farmerPrice = Number(
+        document.getElementById("farmerPrice").value
+    );
+
+    let marketPrice = Number(
+        document.getElementById("marketPrice").value
+    );
+
+    let quantity = Number(
+        document.getElementById("quantity").value
+    );
+
+    if (farmerPrice < 0 || marketPrice < 0 ||
+        quantity <= 0 ||
+        !Number.isFinite(farmerPrice) ||
+        !Number.isFinite(marketPrice) ||
+        !Number.isFinite(quantity)) {
+        alert("Enter valid prices and quantity");
+        return;
+    }
+
+    let farmerTotal = farmerPrice * quantity;
+    let marketTotal = marketPrice * quantity;
+
+    let savings = marketTotal - farmerTotal;
+
+    document.getElementById("result").innerHTML =
+        "Farmer Total: ₹" + farmerTotal.toFixed(2) +
+        "<br>Market Total: ₹" + marketTotal.toFixed(2) +
+        "<br>Consumer Savings: ₹" + savings.toFixed(2);
+}
+
+function registerFarmer() {
+    let name = document.getElementById("name").value;
+    let phone = document.getElementById("phone").value;
+    let location = document.getElementById("location").value;
+    let crop = document.getElementById("crop").value;
+
+    if (!name || !phone || !location || !crop) {
+        alert("Please fill all details");
+        return;
+    }
+
+    document.getElementById("message").innerHTML =
+        "Thank you " + name +
+        "! Your registration is successful.";
+
+    document.getElementById("name").value = "";
+    document.getElementById("phone").value = "";
+    document.getElementById("location").value = "";
+    document.getElementById("crop").value = "";
+}

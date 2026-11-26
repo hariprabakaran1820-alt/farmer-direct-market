@@ -1,103 +1,165 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Farmer Direct Market</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Farmer Direct Market connects farmers directly with consumers for fair prices and fresh produce.">
+  <title>Farmer Direct Market | Quantum Minds</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-<header>
-    <h2>🌱 Farmer Direct Market</h2>
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#products">Products</a>
-        <a href="#calculator">Price Calculator</a>
-        <a href="#farmer">Farmer</a>
-        <a href="#contact">Contact</a>
+  <div class="announcement">🌱 Fair prices for farmers. Fresh produce for everyone.</div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Farmer Direct Market home">
+      <span class="brand-mark">🌿</span>
+      <span><strong>Farmer Direct</strong><small>MARKET</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav id="mainNav" class="main-nav">
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#products" class="nav-link">Products</a>
+      <a href="#farmers" class="nav-link">For Farmers</a>
+      <a href="#price-tool" class="nav-link">Price Calculator</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#contact" class="nav-link">Contact</a>
     </nav>
-</header>
+    <a class="header-cta" href="#products">Shop fresh <span>↗</span></a>
+  </header>
 
-<section class="hero" id="home">
-    <h1>Farmer Direct Market</h1>
-    <h2>From Farmers to Consumers Directly</h2>
-    <p>No unnecessary middlemen. Better earnings for farmers and lower prices for consumers.</p>
-    <a href="#products" class="btn">Explore Products</a>
-</section>
-
-<section id="products">
-    <h1>Our Products</h1>
-    <div class="products">
-        <div class="card">
-            <h2>🍅 Tomato</h2>
-            <p>Farmer Price: ₹25/kg</p>
-            <button onclick="selectProduct('Tomato',25)">Compare Price</button>
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="eyebrow-dot"></span> FARM TO FAMILY, WITHOUT THE MIDDLEMAN</span>
+        <h1>Good food.<br><em>Fair prices.</em><br>A better harvest.</h1>
+        <p class="hero-text">A direct connection between the people who grow your food and the people who enjoy it. Support farmers and bring home fresher produce.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">Explore produce <span>→</span></a>
+          <a class="text-link" href="#farmers">I'm a farmer <span>↗</span></a>
         </div>
-        <div class="card">
-            <h2>🥔 Potato</h2>
-            <p>Farmer Price: ₹30/kg</p>
-            <button onclick="selectProduct('Potato',30)">Compare Price</button>
+        <div class="hero-proof">
+          <div class="avatar-stack"><span>👨🏽‍🌾</span><span>👩🏽‍🌾</span><span>👨🏻‍🌾</span></div>
+          <div><strong>Growing together</strong><small>Fairer trade starts here</small></div>
         </div>
-        <div class="card">
-            <h2>🥕 Carrot</h2>
-            <p>Farmer Price: ₹35/kg</p>
-            <button onclick="selectProduct('Carrot',35)">Compare Price</button>
+      </div>
+      <div class="hero-art">
+        <div class="hero-image" role="img" aria-label="Fresh vegetables in a harvest basket"></div>
+        <div class="floating-card harvest-card"><span class="float-icon">🌾</span><span><strong>Direct from farms</strong><small>Less handling. More freshness.</small></span></div>
+        <div class="floating-card savings-card"><span class="savings-icon">↘</span><span><strong>Fairer prices</strong><small>Value stays with growers</small></span></div>
+        <div class="hero-stamp">GROW<br>LOCAL<br><span>♥</span></div>
+      </div>
+    </section>
+
+    <section class="stats-strip">
+      <div><strong>01</strong><span>Farmer-first<br>marketplace</span></div>
+      <div><strong>02</strong><span>Transparent<br>price comparison</span></div>
+      <div><strong>03</strong><span>Fresh produce<br>made simple</span></div>
+      <div><strong>04</strong><span>Community<br>over commission</span></div>
+    </section>
+
+    <section class="section benefits" id="about">
+      <div class="section-heading">
+        <span class="eyebrow">WHY FARMER DIRECT?</span>
+        <h2>A shorter journey.<br><em>A fairer food system.</em></h2>
+        <p>Every extra link in the supply chain can add cost. We make the farmer-to-consumer connection easier to see and understand.</p>
+      </div>
+      <div class="benefit-grid">
+        <article class="benefit-card"><span class="benefit-icon">🌱</span><h3>Better for farmers</h3><p>Farmers can showcase their harvest and set a direct selling price.</p></article>
+        <article class="benefit-card"><span class="benefit-icon">🥬</span><h3>Better for families</h3><p>Compare prices and discover fresh seasonal produce in one place.</p></article>
+        <article class="benefit-card"><span class="benefit-icon">🤝</span><h3>Better connections</h3><p>Know where your food comes from and who grows it.</p></article>
+      </div>
+    </section>
+
+    <section class="products-section section" id="products">
+      <div class="section-heading heading-row">
+        <div><span class="eyebrow">FRESH FROM THE FARM</span><h2>Today's <em>harvest</em></h2></div>
+        <p>Explore sample listings from local growers. Use the search and category filters to find what you need.</p>
+      </div>
+      <div class="product-toolbar">
+        <label class="search-box"><span>⌕</span><input id="productSearch" type="search" placeholder="Search vegetables, fruits..." aria-label="Search products"></label>
+        <select id="categoryFilter" aria-label="Filter by category"><option value="All">All produce</option><option value="Vegetables">Vegetables</option><option value="Fruits">Fruits</option><option value="Grains">Grains</option></select>
+        <select id="sortProducts" aria-label="Sort products"><option value="default">Sort: Featured</option><option value="low">Price: Low to high</option><option value="high">Price: High to low</option></select>
+      </div>
+      <div class="product-grid" id="productGrid" aria-live="polite"></div>
+      <p class="demo-note">Demo listings and prices are illustrative. Confirm availability and final prices with the farmer before purchase.</p>
+    </section>
+
+    <section class="price-section section" id="price-tool">
+      <div class="price-intro">
+        <span class="eyebrow eyebrow-light">KNOW THE DIFFERENCE</span>
+        <h2>See how a direct sale can make a <em>difference.</em></h2>
+        <p>Compare the farmer's direct price with an example retail price. Adjust the values to explore possible savings and farmer earnings.</p>
+        <div class="price-points"><span>✓ Transparent comparison</span><span>✓ Instant calculation</span><span>✓ Easy to understand</span></div>
+      </div>
+      <div class="calculator-card">
+        <div class="calculator-top"><div><span class="eyebrow">PRICE COMPARISON</span><h3>Calculate your impact</h3></div><span class="calc-icon">₹</span></div>
+        <div class="calc-fields">
+          <label>Product name<input id="calcProduct" type="text" value="Tomatoes" placeholder="e.g. Tomatoes"></label>
+          <label>Quantity (kg)<input id="calcQty" type="number" min="0.1" step="0.1" value="5"></label>
+          <label>Farmer's direct price <span>(₹ / kg)</span><input id="farmerPrice" type="number" min="0" step="0.5" value="25"></label>
+          <label>Retail market price <span>(₹ / kg)</span><input id="retailPrice" type="number" min="0" step="0.5" value="40"></label>
         </div>
-        <div class="card">
-            <h2>🥬 Spinach</h2>
-            <p>Farmer Price: ₹20/kg</p>
-            <button onclick="selectProduct('Spinach',20)">Compare Price</button>
+        <button class="btn btn-primary calc-button" id="calculateBtn">Calculate comparison <span>→</span></button>
+        <div class="calc-results" id="calcResults" aria-live="polite">
+          <div class="result-main"><span>Potential consumer savings</span><strong id="consumerSaving">₹75.00</strong><small id="savingPercent">37.5% less than retail</small></div>
+          <div class="result-pair"><div><small>Farmer direct total</small><strong id="farmerTotal">₹125.00</strong></div><div><small>Retail total</small><strong id="retailTotal">₹200.00</strong></div></div>
+          <p class="result-foot" id="farmerNote">The farmer receives ₹125.00 directly in this example, before their own costs.</p>
         </div>
-    </div>
-</section>
+        <p class="calc-disclaimer">Illustrative estimate only. It does not represent verified market prices, farmer profit, or guaranteed savings.</p>
+      </div>
+    </section>
 
-<section id="calculator">
-    <h1>Price Comparison Calculator</h1>
+    <section class="farmer-section section" id="farmers">
+      <div class="farmer-copy">
+        <span class="eyebrow">GROW WITH US</span>
+        <h2>Your harvest deserves a <em>fair market.</em></h2>
+        <p>Are you a farmer or producer? Add your details to the demo registration form and see how your produce could be listed for direct buyers.</p>
+        <ul class="check-list"><li>Showcase your produce</li><li>Set your own sample selling price</li><li>Connect directly with interested buyers</li></ul>
+      </div>
+      <form class="farmer-form" id="farmerForm">
+        <div class="form-heading"><span class="form-icon">👩🏽‍🌾</span><div><h3>Farmer registration</h3><p>Join the Farmer Direct community</p></div></div>
+        <label>Full name<input name="name" required placeholder="Your name"></label>
+        <label>Phone number<input name="phone" required inputmode="tel" pattern="[0-9+\-\s]{8,15}" placeholder="Your contact number"></label>
+        <label>Village / location<input name="location" required placeholder="Village, district"></label>
+        <label>Main produce<select name="produce" required><option value="">Choose produce type</option><option>Vegetables</option><option>Fruits</option><option>Grains</option><option>Other</option></select></label>
+        <button class="btn btn-dark" type="submit">Submit registration <span>→</span></button>
+        <p class="form-message" id="farmerMessage" role="status"></p>
+        <small class="privacy-note">Demo only: details are saved in this browser, not sent to a server.</small>
+      </form>
+    </section>
 
-    <div class="calculator">
-        <label>Product Name</label>
-        <input type="text" id="product" value="Tomato">
+    <section class="how-section section">
+      <div class="section-heading centered"><span class="eyebrow">HOW IT WORKS</span><h2>From the field to <em>your table.</em></h2></div>
+      <div class="steps-grid">
+        <div class="step"><span>01</span><div class="step-icon">🧑🏽‍🌾</div><h3>Farmers list produce</h3><p>Growers share what is fresh and ready to sell.</p></div>
+        <div class="step"><span>02</span><div class="step-icon">🔎</div><h3>Buyers compare</h3><p>Customers browse products and compare sample prices.</p></div>
+        <div class="step"><span>03</span><div class="step-icon">🤝</div><h3>Connect directly</h3><p>Buyer and farmer coordinate availability and delivery.</p></div>
+        <div class="step"><span>04</span><div class="step-icon">🥗</div><h3>Enjoy fresh food</h3><p>More direct connections help build a stronger local food community.</p></div>
+      </div>
+    </section>
 
-        <label>Farmer Price (₹/kg)</label>
-        <input type="number" id="farmerPrice" value="25">
+    <section class="contact-section section" id="contact">
+      <div><span class="eyebrow eyebrow-light">LET'S CONNECT</span><h2>Good things grow<br><em>when we connect.</em></h2><p>Have a question or want to participate in our project demo? Send us a message.</p></div>
+      <form id="contactForm" class="contact-form">
+        <label>Your name<input name="name" required placeholder="Enter your name"></label>
+        <label>Email address<input name="email" type="email" required placeholder="you@example.com"></label>
+        <label>Message<textarea name="message" rows="3" required placeholder="How can we help?"></textarea></label>
+        <button class="btn btn-light" type="submit">Send message <span>→</span></button>
+        <p id="contactMessage" class="contact-message" role="status"></p>
+        <small>Demo form only. It does not send email or store messages online.</small>
+      </form>
+    </section>
+  </main>
 
-        <label>Market Price (₹/kg)</label>
-        <input type="number" id="marketPrice" value="40">
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#home"><span class="brand-mark">🌿</span><span><strong>Farmer Direct</strong><small>MARKET</small></span></a>
+    <p>Growing a fairer connection between farms and families.</p>
+    <div class="footer-bottom"><span>© <span id="year"></span> Farmer Direct Market</span><span>Designed by <strong>Quantum Minds</strong></span><a href="#home">Back to top ↑</a></div>
+  </footer>
 
-        <label>Quantity (kg)</label>
-        <input type="number" id="quantity" value="5">
-
-        <button onclick="calculate()">Calculate Savings</button>
-
-        <h2 id="result">Savings: ₹75</h2>
-    </div>
-</section>
-
-<section id="farmer">
-    <h1>Farmer Registration</h1>
-    <div class="calculator">
-        <input type="text" id="name" placeholder="Farmer Name">
-        <input type="tel" id="phone" placeholder="Phone Number">
-        <input type="text" id="location" placeholder="Village / Location">
-        <input type="text" id="crop" placeholder="Product Name">
-        <button onclick="registerFarmer()">Register</button>
-        <p id="message"></p>
-    </div>
-</section>
-
-<section id="contact">
-    <h1>Contact Us</h1>
-    <p>Team Name: Quantum Minds</p>
-    <p>Project: Farmer Direct Market</p>
-    <p>Email: quantumminds@example.com</p>
-</section>
-
-<footer>
-    <p>© 2026 Farmer Direct Market | Quantum Minds</p>
-</footer>
-
-<script src="script.js"></script>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
 </body>
 </html>
